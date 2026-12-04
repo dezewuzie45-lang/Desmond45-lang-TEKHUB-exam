@@ -7,7 +7,7 @@ GitHub: [Desmond45-lang](https://github.com/dezewuzie45-lang)
 
 ## About the Project
 
-[using HTML, CSS and JavaScript."]
+["Recreated the supplied FREQUENCY premium audio store landing page using clean, responsive and accessible HTML, CSS and vanilla JavaScript."]
 
 ## Features
 
