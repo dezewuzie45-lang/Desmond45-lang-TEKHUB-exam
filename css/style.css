@@ -3,23 +3,24 @@
     margin: 0;
     box-sizing: border-box;
 }
-.body{
-    background-color: rgba(0, 0, 0, 0.89);
+body{
+    background-color:black;
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     line-height: 1.6;
     overflow-x: hidden;
     color: white;
 }
 header {
-    border-radius: 70px;
+    /* border-radius: 10px; */
     padding: 8px;
-    z-index: -1;
+    /* z-index: -1; */
     width:100%;
     box-shadow:  2px 2px 2px #565658;
+    background-color:black;
 }
 .logo{
-    width: 70px;
-    height: 30px;
+    width: 100px;
+    height: 100px;
 }
 
 .nav-container {
@@ -44,6 +45,42 @@ header {
 .nav-links a:hover {
     color: #9095a7;
 }
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    padding: 9px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.hamburger span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background-color: #1b1b1d;
+    border-radius: 3px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+
+.hamburger.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+.shop{
+    width: 70px;
+    height: 30px;
+}
 .btn-primary {
     border-radius: 50px;
     padding: 12px;
@@ -62,11 +99,189 @@ header {
     background-size: cover;
     background-position: center;
     width: 100%;
-    height: 400px;
-    border-radius: 10px;
+    height: 500px;
+    /* border-radius: 10px; */
     color: white;
+    margin-top:0 ;
+    align-items: center;
+    
+
 }
+ .chill{
+    /* margin-top:30px; */
+ }
+
 .hero .star img{
     width: 20px;
     height: 20px;
+}
+.star{
+    display: flex;
+    /* margin-top: 180px; */
+}
+.em{
+    color:orange;
+}
+.herobs{
+    display: flex;
+    /* margin-top: 2px; */
+    gap:20px
+}
+.hero-btn{
+    padding: 8px;
+    background-color: orange;
+    border-radius: 10px;
+    align-items:center;
+    color: white;
+}
+.hero-btn2{
+    padding: 12px;
+    background-color: transparent;
+    border:2px solid white;
+    border-radius: 10px;
+     align-items:center;
+    color: white;
+}
+.hero-btn img{
+    width:20px;
+    height:20px;
+}
+.hero-btn2 img{
+    width:20px;
+    height:20px;
+}
+.dollar{
+    font-weight: 700;
+}
+.secondsec{
+    margin-top: 40px;
+}
+.container2 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    
+}
+.container2 .box{      
+    height: 200px;
+    width: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    color: white;
+    padding: 20px;
+    font-size: 24px;
+}
+.container2 .box1{
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5), transparent 70%), url(../assets/images/categories/headphones.png);
+    background-size: cover;
+    background-position: center;
+}
+.container2 .box2{
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5), transparent 70%), url(../assets/images/categories/earbuds.png);
+    background-size: cover;
+    background-position: center;
+}
+.container2 .box3{
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5), transparent 70%), url(../assets/images/categories/wireless-speakers.png);
+    background-size: cover;
+    background-position: center;
+}
+.container2 .box4{
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5), transparent 70%), url(../assets/images/categories/accessories.png);
+    background-size: cover;
+    background-position: center;
+}
+.container2 .box1 img{
+    width: 20px;
+    height:20px;
+}
+.container2 .box2 img{
+    width: 20px;
+    height:20px;
+}
+.container2 .box3 img{
+    width: 20px;
+    height:20px;
+}
+.container2 .box4 img{
+    width: 20px;
+    height:20px;
+}
+@media (max-width: 992px) {
+    .container { padding: 0 18px; }
+    header { width: 95%; }
+
+    .main{
+        margin:0 auto
+    }
+    .hamburger {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        width: 40px;
+        height: 40px;
+        padding: 9px;
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+    .hamburger span {
+        display: block;
+        height: 3px;
+        width: 100%;
+        background-color: #1b1b1d;
+        border-radius: 3px;
+        transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+    .hamburger.active span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+    .hamburger.active span:nth-child(2) { opacity: 0; }
+    .hamburger.active span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+    .nav-container { flex-wrap: wrap; padding: 0 8px; }
+    .logo        { order: 1; }
+    .btn-primary { order: 2; margin-left: auto; margin-right: 10px; }
+    .hamburger   { order: 3; }
+
+    .nav-links {
+        order: 4;
+        width: 100%;
+        display: none;
+        flex-direction: column;
+        gap: 0;
+        padding-top: 10px;
+    }
+    .nav-links.open { display: flex; }
+    .nav-links li { width: 100%; text-align: center; }
+    .nav-links a {
+        display: block;
+        padding: 12px 0;
+        font-size: 15px;
+        border-top: 1px solid #eee;
+    }
+
+    .hero-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 22px;
+    }
+    .hero-text { display: contents; }
+    .hero-text small { order: 1; }
+    .hero-text h1    { order: 2; font-size: 2.8rem; }
+    .hero-text p     { order: 3; max-width: 520px; margin: 0 auto; }
+    .hero-image      { order: 4; width: 100%; max-width: 560px; }
+    .firts           { order: 5; justify-content: center; margin-top: 0; }
+
+    
+    .hero-image > img:not([class]) {
+        display: block;
+        width: 100%;
+        aspect-ratio: 4 / 4.2;
+        object-fit: cover;
+        object-position: center top;
+        border-radius: 24px;
+    }
 }
