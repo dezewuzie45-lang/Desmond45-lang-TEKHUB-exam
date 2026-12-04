@@ -31,7 +31,11 @@ Desmond45-lang-TEKHUB-exam/
 |--  |__ style.css
 |-- js/
 |-- |__ script.js
-|-- assets/images/
+|-- assets/
+    |__images/
+    |__branding/
+    |__icons/
+    |__reference
 |__ README.md
 
 ## How to Run
