@@ -3,6 +3,7 @@
 Frontend Development exam project submitted to TEKHUB (Awka, Nigeria).
 
 Author: Ewuzie Chibudom Desmond
+Date: Friday, December 4th, 2026.
 GitHub: [Desmond45-lang](https://github.com/dezewuzie45-lang)
 
 ## About the Project
@@ -12,7 +13,7 @@ GitHub: [Desmond45-lang](https://github.com/dezewuzie45-lang)
 ## Features
 
 - [Responsive layout for mobile, tablet and desktop]
-- [Uninteractive feature, e.g. the navigation bars]
+- [Uninteractive features, e.g. the navigation bars]
 - [A smart Hamburger layout]
 
 ## Technologies Used
@@ -25,13 +26,13 @@ GitHub: [Desmond45-lang](https://github.com/dezewuzie45-lang)
 ## Project Structure
 
 Desmond45-lang-TEKHUB-exam/
-├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
-├── assets/images/
-└── README.md
+|-- index.html
+|-- css/
+|--  |__ style.css
+|-- js/
+|-- |__ script.js
+|-- assets/images/
+|__ README.md
 
 ## How to Run
 
@@ -47,4 +48,4 @@ Desmond45-lang-TEKHUB-exam/
 
 ## Acknowledgements
 
-Thanks to my instructors and the TEKHUB Frontend Development programme.
+Thanks to my Teacher and the TEKHUB Frontend Development programme.
